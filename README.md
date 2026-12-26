@@ -1,5 +1,7 @@
 # News Grid
 
+[Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [Source history](https://github.com/fruscai/news_grid-public/commits/main/)
+
 Open `index.html` to view the fictional edition. The home, articles, and about pages
 work offline without a server. All sample copy and CSS artwork were created for this
 replacement. The project has no third-party media, runtime dependencies, or external requests.
@@ -24,12 +26,16 @@ Open `index.html` directly in a browser. The navigation and article links use lo
 
 In a fresh checkout, all 23 local references and seven article anchors resolved; the three HTML pages and stylesheet all returned HTTP 200 from the documented local server. No automated test runner, live news feed, hosted deployment or packaged release is included. Interactive browser behavior was not tested in this documentation check.
 
-## Contributing
+## Testing a story link offline
 
-Open `index.html` with networking off. Follow an article link, return home and open the About page. Repeat at a narrow viewport. If navigation fails, include the starting page and the target filename. The shell check below only checks that the four local files are present.
+[The home page](index.html) links to individual stories by fragment in [article.html](article.html). The three pages share [style.css](style.css). There is no client router or compilation step.
 
-From the repository root, run the following check in a POSIX shell.
+Follow the reading link from the home page to `article.html#reading`, then use the Home link. With the keyboard, focus the skip link and press Enter. The target is the main content on that page.
 
-```sh
-test -s index.html && test -s article.html && test -s about.html && test -s style.css
-```
+**Troubleshooting.** If the page opens at the top instead of the requested story, compare the fragment after the hash with the article’s `id`. If the page is unstyled, confirm that all three HTML files sit beside `style.css`.
+
+## Source status
+
+**December 26, 2026.** All three pages rendered in headless Chrome and their local file references resolved. A keyboard and narrow-screen review remains useful after layout changes.
+
+No GitHub release was published as of this check. Use the source history above to identify the revision you tested.
