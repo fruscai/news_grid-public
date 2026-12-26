@@ -3,3 +3,23 @@
 Open `index.html` to view the fictional edition. The home, articles, and about pages
 work offline without a server. All sample copy and CSS artwork were created for this
 replacement. The project has no third-party media, runtime dependencies, or external requests.
+
+## Try it locally
+
+Clone the source with Git, or download the source archive from GitHub and extract it.
+
+```sh
+git clone https://github.com/fruscai/news_grid-public.git
+cd news_grid-public
+```
+
+Open `index.html` directly in a browser. The navigation and article links use local files; there is no account, package installation, build step or server requirement. If you prefer an HTTP preview and have Python 3, run `python3 -m http.server 8000 --bind 127.0.0.1` from this folder, then open `http://127.0.0.1:8000`. Stop the preview with Ctrl-C.
+
+## Files and scope
+
+- `index.html`: fictional newspaper front page.
+- `article.html`: sample articles and anchors.
+- `about.html`: edition information.
+- `style.css`: local presentation.
+
+All HTML file links were checked against the public source files. No automated test runner, live news feed, hosted deployment or packaged release is included. Interactive browser behavior was not tested in this documentation check.
