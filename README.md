@@ -23,3 +23,13 @@ Open `index.html` directly in a browser. The navigation and article links use lo
 - `style.css`: local presentation.
 
 In a fresh checkout, all 23 local references and seven article anchors resolved; the three HTML pages and stylesheet all returned HTTP 200 from the documented local server. No automated test runner, live news feed, hosted deployment or packaged release is included. Interactive browser behavior was not tested in this documentation check.
+
+## Contributing
+
+Open `index.html` with networking off. Follow an article link, return home and open the About page. Repeat at a narrow viewport. If navigation fails, include the starting page and the target filename. The shell check below only checks that the four local files are present.
+
+From the repository root, run the following check in a POSIX shell.
+
+```sh
+test -s index.html && test -s article.html && test -s about.html && test -s style.css
+```
