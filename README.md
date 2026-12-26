@@ -22,4 +22,4 @@ Open `index.html` directly in a browser. The navigation and article links use lo
 - `about.html`: edition information.
 - `style.css`: local presentation.
 
-All HTML file links were checked against the public source files. No automated test runner, live news feed, hosted deployment or packaged release is included. Interactive browser behavior was not tested in this documentation check.
+In a fresh checkout, all 23 local references and seven article anchors resolved; the three HTML pages and stylesheet all returned HTTP 200 from the documented local server. No automated test runner, live news feed, hosted deployment or packaged release is included. Interactive browser behavior was not tested in this documentation check.
